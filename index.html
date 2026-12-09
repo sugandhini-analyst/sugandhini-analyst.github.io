@@ -1468,54 +1468,933 @@ body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}h
 
 </article>
 
-   <article class="project-page py-5 d-none" id="project-transaction">
+   
+<article class="project-page py-5 d-none" id="project-transaction">
+
     <a class="btn btn-outline-info mb-4" href="#personal-projects">
-     ← All projects
+        ← All projects
     </a>
-    <p class="eyebrow">
-     Personal project
-    </p>
+
+    <p class="eyebrow">Independent Analytics Project</p>
+
     <h1 class="display-5 fw-bold">
-     Bank Credit &amp; Debit Transaction &amp; Risk Analytics
+        Debit &amp; Credit Analytics
     </h1>
+
+    <h2 class="h4 text-info mb-3">
+        Banking Transaction &amp; Risk Analysis
+    </h2>
+
     <p class="lead">
-     100K+ transactions
+        Analyzing 100K banking transactions to understand
+        financial flows, customer activity, branch performance
+        and potential transaction risks.
     </p>
+
     <p class="text-body-secondary">
-     Excel · SQL · Power BI · Tableau
+        Banking &amp; Financial Services · Excel · SQL ·
+        Power Query · Power BI · Tableau
     </p>
-    <h2 class="h4">
-     Business objective
-    </h2>
-    <p>
-     Monitor financial flows and identify potentially suspicious transactions.
-    </p>
-    <h2 class="h4">
-     Dataset &amp; methodology
-    </h2>
-    <p>
-     Used SQL and Power Query to evaluate credit and debit flows, Excel pivot reports, Power BI DAX dashboards and Tableau trend visualizations across banks and branches.
-    </p>
-    <h2 class="h4">
-     Key findings &amp; impact
-    </h2>
-    <p>
-     Analyzed ₹127.60M credit, ₹127.29M debit and ₹318.12K net flow; flagged 10K high-risk anomalies across bank transfer, credit and debit card channels.
-    </p>
-    <h2 class="h4">
-     Recommendations &amp; limitations
-    </h2>
-    <p>
-     Prioritize flagged transactions for review. Anomaly flags are not proof of fraud; validate thresholds and investigate false positives.
-    </p>
-    <!-- DASHBOARD transaction: replace placeholder with actual authorized screenshot -->
-    <div class="border rounded bg-body-secondary p-5 text-center my-4 text-body-secondary">
-     Dashboard screenshot to be added
-    </div>
-    <div class="d-flex flex-wrap gap-2">
-     <a class="btn btn-info" href="https://github.com/sugandhini-analyst/data-analyst-portfolio/tree/main/Debit%20%26%20Credit%20Analytics" target="_blank" rel="noopener noreferrer">View complete GitHub project</a>
-    </div>
-   </article>
+
+    <!-- 1. EXECUTIVE SUMMARY -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Executive Summary</h2>
+
+        <p>
+            This project analyzes 100,000 banking transactions
+            across six banks and six branches to evaluate
+            financial flows, transaction patterns, customer
+            activity and potential transaction risks.
+            Interactive dashboards developed using Excel,
+            Power BI and Tableau provide a consolidated
+            view of banking transaction performance.
+        </p>
+
+        <div class="row g-3 mt-3">
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Transactions Analyzed
+                    </small>
+                    <h3 class="h2 fw-bold text-info mb-0">100K</h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Total Transaction Value
+                    </small>
+                    <h3 class="h2 fw-bold text-info mb-0">₹254.89M</h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Total Credit Amount
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">₹127.60M</h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Total Debit Amount
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">₹127.29M</h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Net Transaction Amount
+                    </small>
+                    <h3 class="h2 fw-bold text-success mb-0">
+                        +₹318.12K
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Credit-to-Debit Ratio
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">1.0025</h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Banks Analyzed
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">6</h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Branches Analyzed
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">6</h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Business KPIs
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">12</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 2. BUSINESS PROBLEM -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Business Problem</h2>
+
+        <p>
+            Banks process large volumes of financial
+            transactions across multiple customers,
+            branches and payment channels. Monitoring
+            these transactions is essential for understanding
+            financial flows, customer behaviour, operational
+            performance and potential transaction risks.
+        </p>
+
+        <p>
+            The project addresses the need for consolidated
+            transaction reporting by transforming
+            transaction-level data into meaningful KPIs,
+            interactive visualizations and actionable
+            business insights.
+        </p>
+
+    </section>
+
+    <!-- 3. BUSINESS OBJECTIVES -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Business Objectives</h2>
+
+        <ul class="lh-lg">
+            <li>Monitor total credit and debit amounts.</li>
+            <li>Evaluate net financial transaction flows.</li>
+            <li>Analyze daily, weekly and monthly transaction trends.</li>
+            <li>Compare transaction performance across banks and branches.</li>
+            <li>Understand customer payment method preferences.</li>
+            <li>Evaluate customer balances and account activity.</li>
+            <li>Identify high-risk transactions requiring further review.</li>
+            <li>Support data-driven banking decisions.</li>
+        </ul>
+
+    </section>
+
+    <!-- 4. DATASET OVERVIEW -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Dataset Overview</h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered align-middle">
+
+                <tbody>
+
+                    <tr>
+                        <th>Industry</th>
+                        <td>Banking and Financial Services</td>
+                    </tr>
+
+                    <tr>
+                        <th>Project Type</th>
+                        <td>Independent Analytics Project</td>
+                    </tr>
+
+                    <tr>
+                        <th>Dataset Size</th>
+                        <td>100,000 transactions</td>
+                    </tr>
+
+                    <tr>
+                        <th>Transaction Types</th>
+                        <td>Credit and Debit</td>
+                    </tr>
+
+                    <tr>
+                        <th>Transaction Methods</th>
+                        <td>Bank Transfer, Credit Card, Debit Card</td>
+                    </tr>
+
+                    <tr>
+                        <th>Bank Coverage</th>
+                        <td>6 banks</td>
+                    </tr>
+
+                    <tr>
+                        <th>Branch Coverage</th>
+                        <td>6 branches</td>
+                    </tr>
+
+                    <tr>
+                        <th>Analysis Dimensions</th>
+                        <td>
+                            Customer, Transaction Date, Bank,
+                            Branch, Amount, Account Balance,
+                            Transaction Type, Payment Method
+                            and Risk Classification
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- 5. TOOLS AND TECHNOLOGIES -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Tools &amp; Technologies</h2>
+
+        <div class="row g-3">
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">Microsoft Excel</h3>
+                    <p class="mb-0">
+                        Pivot reports, KPI calculations,
+                        interactive charts, slicers and
+                        transaction reporting.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">SQL</h3>
+                    <p class="mb-0">
+                        Data querying, filtering, aggregation
+                        and transaction-level analysis.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">Power Query</h3>
+                    <p class="mb-0">
+                        Data preparation and transformation
+                        for analytical reporting.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">Power BI &amp; DAX</h3>
+                    <p class="mb-0">
+                        Calculated measures, interactive
+                        dashboards, branch performance
+                        and transaction risk monitoring.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">Tableau</h3>
+                    <p class="mb-0">
+                        Interactive visualizations,
+                        transaction trends, payment method
+                        distribution and risk analysis.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 6. ANALYTICAL METHODOLOGY -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Analytical Methodology</h2>
+
+        <ol class="lh-lg">
+
+            <li>
+                <strong>Data Understanding:</strong>
+                Examine transaction attributes, customer
+                information and banking dimensions.
+            </li>
+
+            <li>
+                <strong>Data Preparation:</strong>
+                Prepare transaction data using SQL
+                and Power Query.
+            </li>
+
+            <li>
+                <strong>KPI Development:</strong>
+                Define financial flow, transaction activity,
+                branch performance and risk metrics.
+            </li>
+
+            <li>
+                <strong>Exploratory Data Analysis:</strong>
+                Analyze transaction patterns across time,
+                customers, banks, branches and payment methods.
+            </li>
+
+            <li>
+                <strong>Risk Monitoring:</strong>
+                Examine potentially suspicious transactions
+                using predefined risk classification rules.
+            </li>
+
+            <li>
+                <strong>Dashboard Development:</strong>
+                Develop interactive reports using Excel,
+                Power BI and Tableau.
+            </li>
+
+            <li>
+                <strong>Business Interpretation:</strong>
+                Translate analytical findings into
+                business insights and recommendations.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- 7. KPI DEFINITIONS -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">
+            Key Performance Indicators
+        </h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-striped align-middle">
+
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>KPI</th>
+                        <th>Calculation</th>
+                        <th>Business Purpose</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Total Credit Amount</td>
+                        <td>Sum of amounts where transaction type is Credit</td>
+                        <td>Monitor incoming funds</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Total Debit Amount</td>
+                        <td>Sum of amounts where transaction type is Debit</td>
+                        <td>Monitor outgoing funds</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Credit-to-Debit Ratio</td>
+                        <td>Total Credit / Total Debit</td>
+                        <td>Compare incoming and outgoing funds</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Net Transaction Amount</td>
+                        <td>Total Credit - Total Debit</td>
+                        <td>Measure net transaction flow</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Account Activity Ratio</td>
+                        <td>Transaction Count / Account Balance</td>
+                        <td>Evaluate activity relative to balance</td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td>Transactions per Day/Week/Month</td>
+                        <td>Count of transactions by time period</td>
+                        <td>Identify transaction trends</td>
+                    </tr>
+
+                    <tr>
+                        <td>7</td>
+                        <td>Total Transaction Amount by Branch</td>
+                        <td>Sum of transaction amounts grouped by branch</td>
+                        <td>Compare branch performance</td>
+                    </tr>
+
+                    <tr>
+                        <td>8</td>
+                        <td>Transaction Volume by Bank</td>
+                        <td>Sum of transaction amounts grouped by bank</td>
+                        <td>Compare banking activity</td>
+                    </tr>
+
+                    <tr>
+                        <td>9</td>
+                        <td>Transaction Method Distribution</td>
+                        <td>Count or percentage grouped by payment method</td>
+                        <td>Understand payment preferences</td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>Branch Transaction Growth</td>
+                        <td>Percentage change in transaction amount or volume</td>
+                        <td>Monitor transaction growth and decline</td>
+                    </tr>
+
+                    <tr>
+                        <td>11</td>
+                        <td>High-Risk Transaction Flag</td>
+                        <td>Flag transactions based on predefined risk rules</td>
+                        <td>Identify transactions requiring review</td>
+                    </tr>
+
+                    <tr>
+                        <td>12</td>
+                        <td>Suspicious Transaction Frequency</td>
+                        <td>Count of flagged transactions by period</td>
+                        <td>Monitor potentially suspicious activity</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- 8. DASHBOARD GALLERY -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Dashboard Gallery</h2>
+
+        <p class="text-body-secondary">
+            Click any dashboard to view the full-size image.
+        </p>
+
+        <!-- EXCEL DASHBOARD -->
+
+        <div class="card p-3 mb-4">
+
+            <h3 class="h5 fw-bold">
+                Microsoft Excel — Transaction Overview
+            </h3>
+
+            <p>
+                Financial flow KPIs, monthly transaction
+                trends, branch performance, payment method
+                distribution and customer balance analysis.
+            </p>
+
+            <a href="assets/transaction-excel.webp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="assets/transaction-excel.webp"
+                     class="img-fluid w-100 rounded border"
+                     alt="Excel Bank Debit and Credit Dashboard"
+                     loading="lazy">
+
+            </a>
+
+        </div>
+
+        <!-- POWER BI DASHBOARD 1 -->
+
+        <div class="card p-3 mb-4">
+
+            <h3 class="h5 fw-bold">
+                Power BI — Transaction Performance
+            </h3>
+
+            <p>
+                Credit and debit amounts, net transaction
+                flows, account activity, monthly trends,
+                branch performance and payment channels.
+            </p>
+
+            <a href="assets/transaction-powerbi-1.webp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="assets/transaction-powerbi-1.webp"
+                     class="img-fluid w-100 rounded border"
+                     alt="Power BI Transaction Performance Dashboard"
+                     loading="lazy">
+
+            </a>
+
+        </div>
+
+        <!-- POWER BI DASHBOARD 2 -->
+
+        <div class="card p-3 mb-4">
+
+            <h3 class="h5 fw-bold">
+                Power BI — Transaction Risk Monitoring
+            </h3>
+
+            <p>
+                High-risk transaction classification,
+                bank-wise transaction values, branch
+                transaction growth and customer balances.
+            </p>
+
+            <a href="assets/transaction-powerbi-2.webp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="assets/transaction-powerbi-2.webp"
+                     class="img-fluid w-100 rounded border"
+                     alt="Power BI Transaction Risk Dashboard"
+                     loading="lazy">
+
+            </a>
+
+        </div>
+
+        <!-- TABLEAU DASHBOARD -->
+
+        <div class="card p-3 mb-4">
+
+            <h3 class="h5 fw-bold">
+                Tableau — Transaction Trends &amp; Risk Analysis
+            </h3>
+
+            <p>
+                Daily, weekly and monthly transaction
+                activity, payment method distribution,
+                transaction growth and risk classification.
+            </p>
+
+            <a href="assets/transaction-tableau.webp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="assets/transaction-tableau.webp"
+                     class="img-fluid w-100 rounded border"
+                     alt="Tableau Credit and Debit Analysis Dashboard"
+                     loading="lazy">
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- 9. KEY BUSINESS INSIGHTS -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Key Business Insights</h2>
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">Financial Flow Analysis</h3>
+
+            <p class="mb-0">
+                Total credit amounted to ₹127.60M, while
+                total debit amounted to ₹127.29M.
+                The credit-to-debit ratio of 1.0025
+                indicates nearly balanced transaction flows,
+                with a reported positive net transaction
+                amount of ₹318.12K.
+            </p>
+
+        </div>
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">Monthly Transaction Trends</h3>
+
+            <p class="mb-0">
+                Monthly transaction activity remained
+                relatively stable between January and November,
+                ranging from approximately 8.6K to 9.3K
+                transactions. December recorded approximately
+                305 transactions, requiring validation
+                of reporting-period completeness.
+            </p>
+
+        </div>
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">Branch Performance</h3>
+
+            <p class="mb-0">
+                City Center Branch recorded the highest
+                transaction value of approximately ₹42.9M,
+                while North Branch recorded ₹41.7M.
+                Transaction values were relatively evenly
+                distributed across all six branches.
+            </p>
+
+        </div>
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">Bank-wise Transaction Analysis</h3>
+
+            <p class="mb-0">
+                Kotak Mahindra Bank recorded the highest
+                transaction value of approximately ₹42.83M,
+                followed by Axis Bank at ₹42.71M
+                within the analyzed dataset.
+            </p>
+
+        </div>
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">Payment Channel Distribution</h3>
+
+            <p class="mb-0">
+                Bank transfers, credit cards and debit cards
+                each contributed approximately one-third
+                of transaction activity, indicating a
+                balanced distribution across payment methods.
+            </p>
+
+        </div>
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">Customer Account Activity</h3>
+
+            <p class="mb-0">
+                The Power BI dashboard reported a total
+                balance of 526.08M. Customer-level balance
+                and transaction count visualizations
+                support the analysis of account activity
+                and customer transaction behaviour.
+            </p>
+
+        </div>
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">Transaction Risk Monitoring</h3>
+
+            <p>
+                Power BI reported approximately 10,000
+                high-risk transactions out of 100,000
+                transactions, representing approximately 10%.
+            </p>
+
+            <p class="mb-0">
+                Tableau reported 20,426 high-risk transactions.
+                The difference highlights the need to
+                reconcile risk classification rules,
+                calculations and filters across platforms.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- 10. BUSINESS RECOMMENDATIONS -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Business Recommendations</h2>
+
+        <ul class="lh-lg">
+
+            <li>
+                Prioritize flagged transactions for
+                further investigation.
+            </li>
+
+            <li>
+                Standardize risk classification rules
+                across analytical platforms.
+            </li>
+
+            <li>
+                Monitor branch-level transaction growth
+                to identify operational performance gaps.
+            </li>
+
+            <li>
+                Maintain reliable services across
+                bank transfers, credit cards and debit cards.
+            </li>
+
+            <li>
+                Monitor customer transaction activity
+                and account balance patterns.
+            </li>
+
+            <li>
+                Validate reporting-period completeness
+                before evaluating monthly trends.
+            </li>
+
+            <li>
+                Establish recurring transaction
+                monitoring and KPI reporting.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- 11. DATA LIMITATIONS -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">
+            Data Limitations &amp; Validation
+        </h2>
+
+        <ul class="lh-lg">
+
+            <li>
+                High-risk transaction counts differ
+                across Power BI and Tableau and
+                require reconciliation.
+            </li>
+
+            <li>
+                December transaction data may represent
+                an incomplete reporting period.
+            </li>
+
+            <li>
+                Suspicious transaction frequency
+                calculations require validation
+                against flagged transaction records.
+            </li>
+
+            <li>
+                Account activity ratios depend on
+                balance aggregation and calculation methods.
+            </li>
+
+            <li>
+                Payment method distributions require
+                consistent filters across platforms.
+            </li>
+
+            <li>
+                High-risk transaction flags indicate
+                potential risk and are not proof of fraud.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- 12. BUSINESS VALUE -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Business Value</h2>
+
+        <p>
+            This project demonstrates how transaction-level
+            banking data can be transformed into meaningful
+            insights for financial monitoring, customer
+            activity analysis, operational reporting
+            and transaction risk assessment.
+        </p>
+
+        <p>
+            The analytical dashboards provide a foundation
+            for comparing bank and branch performance,
+            identifying transaction patterns and
+            prioritizing potentially high-risk transactions
+            for further investigation.
+        </p>
+
+    </section>
+
+    <!-- 13. SKILLS DEMONSTRATED -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Skills Demonstrated</h2>
+
+        <div class="d-flex flex-wrap gap-2">
+
+            <span class="badge border text-body p-2">
+                Banking Analytics
+            </span>
+
+            <span class="badge border text-body p-2">
+                Transaction Analytics
+            </span>
+
+            <span class="badge border text-body p-2">
+                Financial Analytics
+            </span>
+
+            <span class="badge border text-body p-2">
+                Transaction Risk Monitoring
+            </span>
+
+            <span class="badge border text-body p-2">
+                Exploratory Data Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                KPI Development
+            </span>
+
+            <span class="badge border text-body p-2">
+                Data Transformation
+            </span>
+
+            <span class="badge border text-body p-2">
+                Business Intelligence
+            </span>
+
+            <span class="badge border text-body p-2">
+                Data Visualization
+            </span>
+
+            <span class="badge border text-body p-2">
+                Time-Series Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                Data Validation
+            </span>
+
+            <span class="badge border text-body p-2">SQL</span>
+
+            <span class="badge border text-body p-2">Excel</span>
+
+            <span class="badge border text-body p-2">Power Query</span>
+
+            <span class="badge border text-body p-2">Power BI</span>
+
+            <span class="badge border text-body p-2">DAX</span>
+
+            <span class="badge border text-body p-2">Tableau</span>
+
+        </div>
+
+    </section>
+
+    <!-- 14. PROJECT RESOURCES -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Project Resources</h2>
+
+        <p>
+            Explore the project files, analytical reports
+            and dashboard resources on GitHub.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2">
+
+            <a class="btn btn-info"
+               href="https://github.com/sugandhini-analyst/data-analyst-portfolio/tree/main/Debit%20%26%20Credit%20Analytics"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View Complete GitHub Project
+
+            </a>
+
+            <a class="btn btn-outline-secondary"
+               href="#personal-projects">
+
+                Explore Other Projects
+
+            </a>
+
+        </div>
+
+    </section>
+
+</article>
+
   </main>
   <footer class="border-top py-4 text-center text-body-secondary small">
    © Sugandhini B S · Data Analytics &amp; Business Intelligence
