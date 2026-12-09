@@ -666,54 +666,1522 @@ body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}h
      GitHub portfolio
     </a>
    </article>
-   <article class="project-page py-5 d-none" id="project-airline">
+   
+<article class="project-page py-5 d-none" id="project-airline">
+
     <a class="btn btn-outline-info mb-4" href="#personal-projects">
-     ← All projects
+        ← All projects
     </a>
-    <p class="eyebrow">
-     Personal project
-    </p>
+
+    <p class="eyebrow">Collaborative Analytics Project</p>
+
     <h1 class="display-5 fw-bold">
-     Airline Load Factor &amp; Performance Analytics
+        High Cloud Airlines
     </h1>
+
+    <h2 class="h4 text-info mb-3">
+        Airline Load Factor &amp; Performance Analytics
+    </h2>
+
     <p class="lead">
-     110K+ flight records
+        Analyzing 110K+ flight records to evaluate seat
+        utilization, passenger demand, carrier performance,
+        route activity and operational efficiency.
     </p>
+
     <p class="text-body-secondary">
-     Excel · SQL · Power BI · Tableau
+        Aviation &amp; Transportation · Excel · SQL ·
+        Power Query · Power BI · Tableau
     </p>
-    <h2 class="h4">
-     Business objective
-    </h2>
-    <p>
-     Evaluate load factor trends, carrier efficiency and route demand.
-    </p>
-    <h2 class="h4">
-     Dataset &amp; methodology
-    </h2>
-    <p>
-     Analyzed 64 attributes using SQL CTEs, window functions and joins, Excel Power Query, 20+ pivot metrics, Power BI DAX drill-downs and Tableau dashboards.
-    </p>
-    <h2 class="h4">
-     Key findings &amp; impact
-    </h2>
-    <p>
-     Load factor ranged from 75.30% to 78.12%; Charter Air Transport reached 93.33%. Weekday/weekend patterns were approximately 76–77%. Chicago–Detroit was a route of interest.
-    </p>
-    <h2 class="h4">
-     Recommendations &amp; limitations
-    </h2>
-    <p>
-     Use route demand and load factor patterns to inform fleet capacity and route strategy; validate with cost and profitability data.
-    </p>
-    <!-- DASHBOARD airline: replace placeholder with actual authorized screenshot -->
-    <div class="border rounded bg-body-secondary p-5 text-center my-4 text-body-secondary">
-     Dashboard screenshot to be added
-    </div>
-    <div class="d-flex flex-wrap gap-2">
-     <a class="btn btn-info" href="https://github.com/sugandhini-analyst/data-analyst-portfolio/tree/main/High%20Cloud%20Airlines" target="_blank" rel="noopener noreferrer">View complete GitHub project</a>
-    </div>
-   </article>
+
+    <!-- 1. EXECUTIVE SUMMARY -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Executive Summary</h2>
+
+        <p>
+            High Cloud Airlines is a collaborative analytics
+            project focused on understanding airline operational
+            performance through historical aviation data.
+            The analysis evaluates load factor trends,
+            passenger traffic, carrier performance,
+            popular routes and seasonal variations
+            between 2008 and 2013.
+        </p>
+
+        <p>
+            Interactive dashboards developed using Excel,
+            Power BI and Tableau provide analytical insights
+            to support capacity planning, route optimization,
+            resource allocation and strategic decision-making.
+        </p>
+
+        <div class="row g-3 mt-3">
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Flight Records Analyzed
+                    </small>
+                    <h3 class="h2 fw-bold text-info mb-0">
+                        110K+
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Dataset Attributes
+                    </small>
+                    <h3 class="h2 fw-bold text-info mb-0">
+                        64
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Analysis Period
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">
+                        2008–2013
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Load Factor in 2008
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">
+                        75.30%
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Load Factor in 2013
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">
+                        78.12%
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Historical Load Factor Improvement
+                    </small>
+                    <h3 class="h2 fw-bold text-success mb-0">
+                        +2.82 pp
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Peak Monthly Load Factor — July
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">
+                        81.50%
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Highest Displayed Carrier Load Factor
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">
+                        93.33%
+                    </h3>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-4">
+                <div class="card h-100 p-3">
+                    <small class="text-body-secondary">
+                        Reported Passenger Count — Tableau
+                    </small>
+                    <h3 class="h2 fw-bold mb-0">
+                        187.02M
+                    </h3>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="small text-body-secondary mt-3">
+            pp = percentage points. Passenger and coverage
+            metrics require cross-platform validation.
+        </p>
+
+    </section>
+
+    <!-- 2. BUSINESS PROBLEM -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Business Problem</h2>
+
+        <p>
+            Airlines operate in a highly competitive
+            environment where passenger demand,
+            available seating capacity, route performance
+            and operational costs influence business
+            performance and profitability.
+        </p>
+
+        <p>
+            Low seat utilization can indicate unused
+            capacity, while consistently high load factors
+            may indicate opportunities to evaluate
+            additional capacity or flight frequency.
+        </p>
+
+        <p>
+            The project addresses the need to understand
+            historical airline performance and transform
+            large volumes of aviation data into meaningful
+            insights for operational and strategic planning.
+        </p>
+
+    </section>
+
+    <!-- 3. BUSINESS OBJECTIVES -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Business Objectives</h2>
+
+        <ul class="lh-lg">
+
+            <li>
+                Evaluate airline load factor across years,
+                quarters and months.
+            </li>
+
+            <li>
+                Identify peak and off-peak travel periods.
+            </li>
+
+            <li>
+                Compare carrier-wise seat utilization.
+            </li>
+
+            <li>
+                Identify leading carriers based on
+                transported passenger counts.
+            </li>
+
+            <li>
+                Analyze popular origin-to-destination routes.
+            </li>
+
+            <li>
+                Compare weekday and weekend travel patterns.
+            </li>
+
+            <li>
+                Evaluate geographical coverage and
+                reported travel distance.
+            </li>
+
+            <li>
+                Identify opportunities for capacity planning
+                and operational improvement.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- 4. DATASET OVERVIEW -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Dataset Overview</h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered align-middle">
+
+                <tbody>
+
+                    <tr>
+                        <th>Industry</th>
+                        <td>Aviation and Transportation</td>
+                    </tr>
+
+                    <tr>
+                        <th>Project Name</th>
+                        <td>High Cloud Airlines</td>
+                    </tr>
+
+                    <tr>
+                        <th>Project Type</th>
+                        <td>Collaborative Analytics Project</td>
+                    </tr>
+
+                    <tr>
+                        <th>Dataset Size</th>
+                        <td>110K+ flight records</td>
+                    </tr>
+
+                    <tr>
+                        <th>Dataset Attributes</th>
+                        <td>64 attributes</td>
+                    </tr>
+
+                    <tr>
+                        <th>Analysis Period</th>
+                        <td>2008–2013</td>
+                    </tr>
+
+                    <tr>
+                        <th>Reported Airlines</th>
+                        <td>207 — Tableau dashboard</td>
+                    </tr>
+
+                    <tr>
+                        <th>Reported Countries</th>
+                        <td>106 — Tableau dashboard</td>
+                    </tr>
+
+                    <tr>
+                        <th>Reported Cities</th>
+                        <td>1,296 — Tableau dashboard</td>
+                    </tr>
+
+                    <tr>
+                        <th>Analysis Dimensions</th>
+                        <td>
+                            Carrier, Passenger Count,
+                            Available Seats, Origin City,
+                            Destination City, Country,
+                            Distance, Year, Quarter,
+                            Month and Day of Week
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- 5. TOOLS AND TECHNOLOGIES -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Tools &amp; Technologies</h2>
+
+        <div class="row g-3">
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">Microsoft Excel</h3>
+
+                    <p class="mb-0">
+                        Exploratory data analysis,
+                        initial data cleaning,
+                        20+ pivot-based metrics,
+                        charts and airline performance reporting.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">SQL</h3>
+
+                    <p class="mb-0">
+                        Data extraction, joins, CTEs,
+                        window functions, aggregations
+                        and carrier-level and route-level analysis.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">Power Query</h3>
+
+                    <p class="mb-0">
+                        Data cleaning, transformation,
+                        date preparation and analytical
+                        dataset development.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">Power BI &amp; DAX</h3>
+
+                    <p class="mb-0">
+                        Data modeling, calculated measures,
+                        interactive dashboards, drill-down
+                        analysis and time-based filtering.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">Tableau</h3>
+
+                    <p class="mb-0">
+                        Interactive visual analytics,
+                        carrier comparisons, passenger traffic,
+                        geographical coverage and route analysis.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 6. ANALYTICAL METHODOLOGY -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Analytical Methodology</h2>
+
+        <ol class="lh-lg">
+
+            <li>
+                <strong>Data Understanding:</strong>
+                Examine aviation records and identify
+                relevant passenger, carrier, seating,
+                route and geographical attributes.
+            </li>
+
+            <li>
+                <strong>Data Preparation:</strong>
+                Review data quality, reporting formats
+                and date fields using Excel and Power Query.
+            </li>
+
+            <li>
+                <strong>SQL Analysis:</strong>
+                Use joins, CTEs, window functions
+                and aggregations to support analytical queries.
+            </li>
+
+            <li>
+                <strong>Data Modeling:</strong>
+                Establish relationships between relevant
+                aviation data attributes and reporting dimensions.
+            </li>
+
+            <li>
+                <strong>KPI Development:</strong>
+                Define load factor, passenger traffic,
+                carrier performance, route activity
+                and geographical coverage metrics.
+            </li>
+
+            <li>
+                <strong>Time-Series Analysis:</strong>
+                Evaluate historical performance across
+                years, quarters, months and day types.
+            </li>
+
+            <li>
+                <strong>Exploratory Data Analysis:</strong>
+                Compare passenger demand, route activity
+                and carrier-level performance.
+            </li>
+
+            <li>
+                <strong>Dashboard Development:</strong>
+                Develop visual reports using Excel,
+                Power BI and Tableau.
+            </li>
+
+            <li>
+                <strong>Business Interpretation:</strong>
+                Translate analytical findings into
+                recommendations for capacity planning,
+                route strategy and operational improvement.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- 7. KPI DEFINITIONS -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">
+            Key Performance Indicators
+        </h2>
+
+        <p class="text-body-secondary">
+            Business definitions for the metrics
+            represented in the analytical dashboards.
+        </p>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-striped align-middle">
+
+                <thead>
+
+                    <tr>
+                        <th>No.</th>
+                        <th>KPI</th>
+                        <th>Calculation / Definition</th>
+                        <th>Business Purpose</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Load Factor</td>
+                        <td>
+                            Transported Passengers /
+                            Available Seats × 100
+                        </td>
+                        <td>Measure seat utilization</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Yearly Load Factor</td>
+                        <td>Load factor grouped by year</td>
+                        <td>Evaluate historical performance</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Quarterly Load Factor</td>
+                        <td>Load factor grouped by quarter</td>
+                        <td>Identify seasonal patterns</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Monthly Load Factor</td>
+                        <td>Load factor grouped by month</td>
+                        <td>Identify peak and off-peak periods</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Carrier-wise Load Factor</td>
+                        <td>Load factor grouped by carrier</td>
+                        <td>Compare carrier seat utilization</td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td>Passenger Traffic by Carrier</td>
+                        <td>Passenger count grouped by carrier</td>
+                        <td>Identify leading carriers</td>
+                    </tr>
+
+                    <tr>
+                        <td>7</td>
+                        <td>Top Routes</td>
+                        <td>
+                            Rank origin-to-destination routes
+                            by the selected performance metric
+                        </td>
+                        <td>Identify important travel routes</td>
+                    </tr>
+
+                    <tr>
+                        <td>8</td>
+                        <td>Weekday vs Weekend Load Factor</td>
+                        <td>Load factor grouped by day type</td>
+                        <td>Support flight scheduling decisions</td>
+                    </tr>
+
+                    <tr>
+                        <td>9</td>
+                        <td>Total Airlines</td>
+                        <td>Distinct count of carriers</td>
+                        <td>Measure airline coverage</td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>Total Countries</td>
+                        <td>Distinct count of countries</td>
+                        <td>Evaluate geographical coverage</td>
+                    </tr>
+
+                    <tr>
+                        <td>11</td>
+                        <td>Total Cities</td>
+                        <td>Distinct count of cities</td>
+                        <td>Evaluate network coverage</td>
+                    </tr>
+
+                    <tr>
+                        <td>12</td>
+                        <td>Transported Passengers</td>
+                        <td>Sum of transported passenger counts</td>
+                        <td>Measure passenger traffic</td>
+                    </tr>
+
+                    <tr>
+                        <td>13</td>
+                        <td>Total Distance</td>
+                        <td>Aggregated reported distance</td>
+                        <td>Evaluate travel activity</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="small text-body-secondary">
+            Actual dashboard calculations, aggregation
+            methods and distance units require verification.
+        </p>
+
+    </section>
+
+    <!-- 8. DASHBOARD GALLERY -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Dashboard Gallery</h2>
+
+        <p class="text-body-secondary">
+            Click any dashboard to view the full-size image.
+        </p>
+
+        <!-- EXCEL DASHBOARD -->
+
+        <div class="card p-3 mb-4">
+
+            <h3 class="h5 fw-bold">
+                Microsoft Excel — Airline Performance Analysis
+            </h3>
+
+            <p>
+                Yearly, quarterly and monthly load factor
+                trends, carrier-wise seat utilization,
+                passenger traffic rankings, route analysis
+                and weekday versus weekend performance.
+            </p>
+
+            <a href="assets/airline-excel.webp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="assets/airline-excel.webp"
+                     class="img-fluid w-100 rounded border"
+                     alt="High Cloud Airlines Excel Dashboard"
+                     loading="lazy">
+
+            </a>
+
+        </div>
+
+        <!-- POWER BI DASHBOARD -->
+
+        <div class="card p-3 mb-4">
+
+            <h3 class="h5 fw-bold">
+                Power BI — Airline Load Factor Performance
+            </h3>
+
+            <p>
+                Interactive carrier comparisons,
+                passenger activity, route analysis,
+                weekday and weekend distribution,
+                geographical metrics and time-based filtering.
+            </p>
+
+            <a href="assets/airline-powerbi.webp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="assets/airline-powerbi.webp"
+                     class="img-fluid w-100 rounded border"
+                     alt="High Cloud Airlines Power BI Dashboard"
+                     loading="lazy">
+
+            </a>
+
+        </div>
+
+        <!-- TABLEAU DASHBOARD -->
+
+        <div class="card p-3 mb-4">
+
+            <h3 class="h5 fw-bold">
+                Tableau — Passenger Traffic &amp; Route Analysis
+            </h3>
+
+            <p>
+                Carrier rankings, passenger traffic,
+                country and city coverage, day-wise distance,
+                weekday and weekend activity and
+                top passenger routes.
+            </p>
+
+            <a href="assets/airline-tableau.webp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="assets/airline-tableau.webp"
+                     class="img-fluid w-100 rounded border"
+                     alt="High Cloud Airlines Tableau Dashboard"
+                     loading="lazy">
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- 9. KEY BUSINESS INSIGHTS -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Key Business Insights</h2>
+
+        <!-- YEARLY PERFORMANCE -->
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">
+                Historical Load Factor Performance
+            </h3>
+
+            <p>
+                Load factor increased from 75.30% in 2008
+                to 78.12% in 2013, representing a historical
+                improvement of 2.82 percentage points.
+            </p>
+
+            <div class="table-responsive">
+
+                <table class="table table-sm align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Year</th>
+                            <th>Load Factor</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>2008</td><td>75.30%</td></tr>
+                        <tr><td>2009</td><td>75.41%</td></tr>
+                        <tr><td>2010</td><td>76.92%</td></tr>
+                        <tr><td>2011</td><td>77.72%</td></tr>
+                        <tr><td>2012</td><td>77.19%</td></tr>
+                        <tr><td>2013</td><td>78.12%</td></tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="mb-0">
+                The overall trend indicates improved
+                historical seat utilization, despite
+                a slight decline in 2012.
+            </p>
+
+        </div>
+
+        <!-- QUARTERLY PERFORMANCE -->
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">
+                Quarterly Load Factor Analysis
+            </h3>
+
+            <div class="table-responsive">
+
+                <table class="table table-sm align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Quarter</th>
+                            <th>Load Factor</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>Q1</td><td>72.98%</td></tr>
+                        <tr><td>Q2</td><td>78.07%</td></tr>
+                        <tr><td>Q3</td><td>79.09%</td></tr>
+                        <tr><td>Q4</td><td>76.83%</td></tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="mb-0">
+                Q3 recorded the highest load factor
+                at 79.09%, while Q1 recorded the lowest
+                at 72.98%. The difference of 6.11
+                percentage points highlights seasonal
+                variations in seat utilization.
+            </p>
+
+        </div>
+
+        <!-- MONTHLY PERFORMANCE -->
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">
+                Monthly Load Factor &amp; Seasonality
+            </h3>
+
+            <div class="table-responsive">
+
+                <table class="table table-sm align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Month</th>
+                            <th>Load Factor</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr><td>January</td><td>69.71%</td></tr>
+                        <tr><td>February</td><td>71.61%</td></tr>
+                        <tr><td>March</td><td>77.24%</td></tr>
+                        <tr><td>April</td><td>76.47%</td></tr>
+                        <tr><td>May</td><td>77.13%</td></tr>
+                        <tr><td>June</td><td>80.56%</td></tr>
+                        <tr><td>July</td><td>81.50%</td></tr>
+                        <tr><td>August</td><td>79.80%</td></tr>
+                        <tr><td>September</td><td>75.56%</td></tr>
+                        <tr><td>October</td><td>78.32%</td></tr>
+                        <tr><td>November</td><td>76.45%</td></tr>
+                        <tr><td>December</td><td>75.64%</td></tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p>
+                July recorded the highest monthly load
+                factor at 81.50%, while January recorded
+                the lowest at 69.71%.
+            </p>
+
+            <p class="mb-0">
+                The difference of 11.79 percentage points
+                provides an opportunity to investigate
+                seasonal capacity planning, scheduling
+                and promotional strategies.
+            </p>
+
+        </div>
+
+        <!-- CARRIER PERFORMANCE -->
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">
+                Carrier-wise Seat Utilization
+            </h3>
+
+            <p class="mb-0">
+                Charter Air Transport recorded a load
+                factor of 93.33%, the highest among
+                the carriers displayed in the Excel
+                carrier comparison chart.
+                Mesaba Airlines recorded 88.89%,
+                while Republic Airlines recorded 87.24%.
+                These results provide a basis for
+                benchmarking carrier seat utilization.
+            </p>
+
+        </div>
+
+        <!-- PASSENGER TRAFFIC -->
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">
+                Passenger Traffic by Carrier
+            </h3>
+
+            <div class="table-responsive">
+
+                <table class="table table-sm align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Carrier</th>
+                            <th>Reported Passengers</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Southwest Airlines</td>
+                            <td>34.11M</td>
+                        </tr>
+
+                        <tr>
+                            <td>Delta Air Lines</td>
+                            <td>28.84M</td>
+                        </tr>
+
+                        <tr>
+                            <td>US Airways</td>
+                            <td>15.65M</td>
+                        </tr>
+
+                        <tr>
+                            <td>Continental Airlines</td>
+                            <td>13.12M</td>
+                        </tr>
+
+                        <tr>
+                            <td>JetBlue Airways</td>
+                            <td>7.31M</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="mb-0">
+                Southwest Airlines and Delta Air Lines
+                recorded the highest passenger counts
+                in the Excel dashboard. These figures
+                represent observed passenger traffic
+                rather than direct measures of customer
+                satisfaction or preference.
+            </p>
+
+        </div>
+
+        <!-- ROUTE ANALYSIS -->
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">
+                Route Performance Analysis
+            </h3>
+
+            <p>
+                Chicago–Detroit was identified as a route
+                of interest in the existing route analysis.
+                The Tableau dashboard also highlights
+                routes involving Atlanta, New York,
+                Orlando, Washington DC and Fort Lauderdale.
+            </p>
+
+            <p class="mb-0">
+                Route-level analysis provides a foundation
+                for evaluating passenger traffic,
+                network performance and potential
+                capacity allocation opportunities.
+                Route profitability requires additional
+                revenue and operating cost data.
+            </p>
+
+        </div>
+
+        <!-- WEEKDAY AND WEEKEND -->
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">
+                Weekday vs Weekend Performance
+            </h3>
+
+            <div class="row g-3 my-2">
+
+                <div class="col-6">
+
+                    <div class="border rounded p-3">
+
+                        <small class="text-body-secondary">
+                            Weekday Load Factor
+                        </small>
+
+                        <h3 class="h2 fw-bold mb-0">
+                            76.73%
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <div class="col-6">
+
+                    <div class="border rounded p-3">
+
+                        <small class="text-body-secondary">
+                            Weekend Load Factor
+                        </small>
+
+                        <h3 class="h2 fw-bold mb-0">
+                            76.96%
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="mb-0">
+                Weekend load factor was slightly higher
+                by 0.23 percentage points. Overall,
+                seat utilization remained relatively
+                consistent across weekdays and weekends.
+            </p>
+
+        </div>
+
+        <!-- GEOGRAPHICAL COVERAGE -->
+
+        <div class="card p-3 mb-3">
+
+            <h3 class="h5 fw-bold">
+                Geographical Coverage &amp; Passenger Activity
+            </h3>
+
+            <p class="mb-0">
+                The Tableau dashboard reports 207 airlines,
+                106 countries, 1,296 cities, 187.02M
+                transported passengers and 82.34M
+                aggregated distance. These metrics
+                provide a broad overview of the reported
+                aviation network and travel activity,
+                subject to aggregation and filter validation.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- 10. BUSINESS RECOMMENDATIONS -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Business Recommendations</h2>
+
+        <div class="row g-3">
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">
+                        Seasonal Capacity Planning
+                    </h3>
+
+                    <p class="mb-0">
+                        Evaluate additional seating capacity
+                        and flight frequency during peak
+                        travel months such as June and July,
+                        subject to demand and cost analysis.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">
+                        Off-Peak Demand Management
+                    </h3>
+
+                    <p class="mb-0">
+                        Investigate lower seat utilization
+                        during January and February and
+                        evaluate targeted promotional
+                        and pricing strategies.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">
+                        Route Optimization
+                    </h3>
+
+                    <p class="mb-0">
+                        Evaluate high-traffic routes
+                        for potential capacity adjustments
+                        and review underperforming routes
+                        using revenue and cost information.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">
+                        Carrier Benchmarking
+                    </h3>
+
+                    <p class="mb-0">
+                        Compare carrier-level load factors
+                        and investigate operational
+                        differences to identify potential
+                        improvement opportunities.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">
+                        Flight Scheduling
+                    </h3>
+
+                    <p class="mb-0">
+                        Use weekday, weekend and seasonal
+                        activity patterns alongside
+                        passenger demand forecasts
+                        to support scheduling decisions.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="card h-100 p-3">
+
+                    <h3 class="h5 fw-bold">
+                        KPI Standardization
+                    </h3>
+
+                    <p class="mb-0">
+                        Establish consistent metric
+                        definitions, aggregation methods
+                        and reporting filters across
+                        Excel, Power BI and Tableau.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 11. DATA QUALITY AND LIMITATIONS -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">
+            Data Quality &amp; Limitations
+        </h2>
+
+        <p>
+            The project involved challenges related to
+            large data volumes, data quality, complex
+            relationships, date fields and reporting
+            format consistency.
+        </p>
+
+        <h3 class="h5 fw-bold mt-4">
+            Cross-Platform KPI Validation
+        </h3>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered align-middle">
+
+                <thead>
+
+                    <tr>
+                        <th>Metric</th>
+                        <th>Power BI</th>
+                        <th>Tableau</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Total Airlines</td>
+                        <td>176</td>
+                        <td>207</td>
+                    </tr>
+
+                    <tr>
+                        <td>Total Countries</td>
+                        <td>95</td>
+                        <td>106</td>
+                    </tr>
+
+                    <tr>
+                        <td>Total Cities</td>
+                        <td>14.63K</td>
+                        <td>1,296</td>
+                    </tr>
+
+                    <tr>
+                        <td>Transported Passengers</td>
+                        <td>11.50K</td>
+                        <td>187.02M</td>
+                    </tr>
+
+                    <tr>
+                        <td>Total Distance</td>
+                        <td>66M</td>
+                        <td>82.34M</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <ul class="lh-lg">
+
+            <li>
+                Dashboard totals require reconciliation
+                across reporting platforms.
+            </li>
+
+            <li>
+                Distinct counts, aggregation methods,
+                filters and data model relationships
+                require validation.
+            </li>
+
+            <li>
+                Load factor measures should be
+                consistently calculated and displayed
+                as percentages.
+            </li>
+
+            <li>
+                Weekday and weekend activity shares
+                should not be confused with seat
+                utilization percentages.
+            </li>
+
+            <li>
+                Passenger counts represent observed
+                traffic and do not directly measure
+                customer satisfaction.
+            </li>
+
+            <li>
+                Distance units and aggregation methods
+                require confirmation.
+            </li>
+
+            <li>
+                Historical performance between
+                2008 and 2013 may not represent
+                current aviation market conditions.
+            </li>
+
+            <li>
+                Revenue, fuel costs, operating expenses
+                and route profitability data are needed
+                to quantify financial impact.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- 12. BUSINESS VALUE -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Business Value</h2>
+
+        <p>
+            This project demonstrates how aviation
+            operational data can be transformed into
+            meaningful business intelligence to support
+            airline performance monitoring and
+            strategic decision-making.
+        </p>
+
+        <div class="row g-3">
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">
+                        Operational Efficiency
+                    </h3>
+                    <p class="mb-0">
+                        Identify opportunities to improve
+                        seating capacity utilization.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">
+                        Resource Allocation
+                    </h3>
+                    <p class="mb-0">
+                        Support fleet and capacity
+                        planning using historical
+                        performance patterns.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">
+                        Passenger Demand Insights
+                    </h3>
+                    <p class="mb-0">
+                        Understand seasonal travel
+                        patterns and carrier-level
+                        passenger activity.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 p-3">
+                    <h3 class="h5 fw-bold">
+                        Strategic Decision Support
+                    </h3>
+                    <p class="mb-0">
+                        Provide analytical insights
+                        for evaluating route strategy,
+                        scheduling and operational
+                        improvement opportunities.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="small text-body-secondary mt-3">
+            These are potential business applications
+            of the analysis, not measured financial
+            or operational improvements resulting
+            from implementation.
+        </p>
+
+    </section>
+
+    <!-- 13. SKILLS DEMONSTRATED -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Skills Demonstrated</h2>
+
+        <div class="d-flex flex-wrap gap-2">
+
+            <span class="badge border text-body p-2">
+                Aviation Analytics
+            </span>
+
+            <span class="badge border text-body p-2">
+                Operations Analytics
+            </span>
+
+            <span class="badge border text-body p-2">
+                Load Factor Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                Passenger Demand Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                Route Performance Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                Capacity Planning Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                Time-Series Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                Seasonal Trend Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                Exploratory Data Analysis
+            </span>
+
+            <span class="badge border text-body p-2">
+                KPI Development
+            </span>
+
+            <span class="badge border text-body p-2">
+                Data Cleaning
+            </span>
+
+            <span class="badge border text-body p-2">
+                Data Transformation
+            </span>
+
+            <span class="badge border text-body p-2">
+                Data Modeling
+            </span>
+
+            <span class="badge border text-body p-2">
+                Business Intelligence
+            </span>
+
+            <span class="badge border text-body p-2">
+                Data Visualization
+            </span>
+
+            <span class="badge border text-body p-2">
+                SQL
+            </span>
+
+            <span class="badge border text-body p-2">
+                CTEs
+            </span>
+
+            <span class="badge border text-body p-2">
+                Window Functions
+            </span>
+
+            <span class="badge border text-body p-2">
+                Excel
+            </span>
+
+            <span class="badge border text-body p-2">
+                Power Query
+            </span>
+
+            <span class="badge border text-body p-2">
+                Power BI
+            </span>
+
+            <span class="badge border text-body p-2">
+                DAX
+            </span>
+
+            <span class="badge border text-body p-2">
+                Tableau
+            </span>
+
+            <span class="badge border text-body p-2">
+                Team Collaboration
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- 14. PROJECT RESOURCES -->
+
+    <section class="my-5">
+
+        <h2 class="h3 fw-bold">Project Resources</h2>
+
+        <p>
+            Explore the project files, analytical reports,
+            dashboard resources and supporting materials
+            on GitHub.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2">
+
+            <a class="btn btn-info"
+               href="https://github.com/sugandhini-analyst/data-analyst-portfolio/tree/main/High%20Cloud%20Airlines"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                View Complete GitHub Project
+
+            </a>
+
+            <a class="btn btn-outline-secondary"
+               href="#personal-projects">
+
+                Explore Other Projects
+
+            </a>
+
+        </div>
+
+    </section>
+
+</article>
+
  
 <article class="project-page py-5 d-none" id="project-loan">
 
